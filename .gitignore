@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Segredos e credenciais (nunca versionar)
+.env
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+
+# Dados locais (o dado vive no BigQuery/GCS, não no Git)
+data/
+*.parquet
