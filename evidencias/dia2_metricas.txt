@@ -1,0 +1,25 @@
++-------------------------+------------------------------+---------+-----------+--------------+-------------------+-------------+
+|         run_id          |            tabela            | status  | duracao_s | linhas_saida | bytes_processados | bytes_saida |
++-------------------------+------------------------------+---------+-----------+--------------+-------------------+-------------+
+| 20261123T232222Z-b613dc | alunos                       | SUCESSO |    11.574 |      3867999 |         869738394 |    77089638 |
+| 20261123T232222Z-b613dc | municipio                    | SUCESSO |     6.926 |        23995 |           5799677 |      493354 |
+| 20261123T232222Z-b613dc | uf                           | SUCESSO |     6.944 |          145 |             32550 |       12963 |
+| 20261123T232222Z-b613dc | dicionario                   | SUCESSO |     6.303 |           27 |              4778 |        3427 |
+| 20261123T232222Z-b613dc | meta_alfabetizacao_brasil    | SUCESSO |     6.508 |            3 |               855 |        5498 |
+| 20261123T232222Z-b613dc | meta_alfabetizacao_uf        | SUCESSO |     6.816 |           81 |             22929 |        8303 |
+| 20261123T232222Z-b613dc | meta_alfabetizacao_municipio | SUCESSO |     6.896 |        10704 |           3458496 |      218637 |
+| 20261123T232531Z-3d1b7c | alunos                       | PULADA  |     2.077 |         NULL |              NULL |        NULL |
+| 20261123T232531Z-3d1b7c | municipio                    | PULADA  |     1.769 |         NULL |              NULL |        NULL |
+| 20261123T232531Z-3d1b7c | uf                           | PULADA  |     1.823 |         NULL |              NULL |        NULL |
+| 20261123T232531Z-3d1b7c | dicionario                   | PULADA  |     1.679 |         NULL |              NULL |        NULL |
+| 20261123T232531Z-3d1b7c | meta_alfabetizacao_brasil    | PULADA  |     1.535 |         NULL |              NULL |        NULL |
+| 20261123T232531Z-3d1b7c | meta_alfabetizacao_uf        | PULADA  |      1.61 |         NULL |              NULL |        NULL |
+| 20261123T232531Z-3d1b7c | meta_alfabetizacao_municipio | PULADA  |     1.555 |         NULL |              NULL |        NULL |
+| 20261123T233243Z-902dd7 | alunos                       | SUCESSO |     9.116 |      3867999 |        1470931548 |    77049229 |
+| 20261123T233243Z-902dd7 | municipio                    | SUCESSO |     4.752 |        23995 |           9767293 |      495167 |
+| 20261123T233243Z-902dd7 | uf                           | SUCESSO |     4.969 |          145 |             54770 |       12963 |
+| 20261123T233243Z-902dd7 | dicionario                   | SUCESSO |     5.115 |           27 |              8382 |        4207 |
+| 20261123T233243Z-902dd7 | meta_alfabetizacao_brasil    | SUCESSO |     4.555 |            3 |              1440 |        6943 |
+| 20261123T233243Z-902dd7 | meta_alfabetizacao_uf        | SUCESSO |     4.973 |           81 |             38484 |        9833 |
+| 20261123T233243Z-902dd7 | meta_alfabetizacao_municipio | SUCESSO |     4.772 |        10704 |           5765760 |      220274 |
++-------------------------+------------------------------+---------+-----------+--------------+-------------------+-------------+

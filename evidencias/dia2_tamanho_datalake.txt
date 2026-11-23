@@ -1,0 +1,1 @@
+155630436    gs://prismatic-fact-512912-r5-datalake/bronze/

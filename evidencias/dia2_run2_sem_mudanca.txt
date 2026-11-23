@@ -1,0 +1,8 @@
+run_id=20261123T232531Z-3d1b7c
+[PULADA] carga_bronze alunos | 2.077s | entrada=3867999 saida=None bytes=None
+[PULADA] carga_bronze municipio | 1.769s | entrada=23995 saida=None bytes=None
+[PULADA] carga_bronze uf | 1.823s | entrada=145 saida=None bytes=None
+[PULADA] carga_bronze dicionario | 1.679s | entrada=27 saida=None bytes=None
+[PULADA] carga_bronze meta_alfabetizacao_brasil | 1.535s | entrada=3 saida=None bytes=None
+[PULADA] carga_bronze meta_alfabetizacao_uf | 1.61s | entrada=81 saida=None bytes=None
+[PULADA] carga_bronze meta_alfabetizacao_municipio | 1.555s | entrada=10704 saida=None bytes=None

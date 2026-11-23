@@ -1,0 +1,8 @@
+run_id=20261123T233243Z-902dd7
+[SUCESSO] carga_bronze alunos | 9.116s | entrada=3867999 saida=3867999 bytes=1470931548
+[SUCESSO] carga_bronze municipio | 4.752s | entrada=23995 saida=23995 bytes=9767293
+[SUCESSO] carga_bronze uf | 4.969s | entrada=145 saida=145 bytes=54770
+[SUCESSO] carga_bronze dicionario | 5.115s | entrada=27 saida=27 bytes=8382
+[SUCESSO] carga_bronze meta_alfabetizacao_brasil | 4.555s | entrada=3 saida=3 bytes=1440
+[SUCESSO] carga_bronze meta_alfabetizacao_uf | 4.973s | entrada=81 saida=81 bytes=38484
+[SUCESSO] carga_bronze meta_alfabetizacao_municipio | 4.772s | entrada=10704 saida=10704 bytes=5765760
