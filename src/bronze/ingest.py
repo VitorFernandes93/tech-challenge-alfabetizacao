@@ -86,11 +86,14 @@ def carregar_tabela(client, tabela, run_id, ingested_at, forcar):
         if reg["linhas_saida"] != linhas_fonte:
             raise RuntimeError(f"{tabela}: Bronze recebeu {reg['linhas_saida']} linhas, fonte tem {linhas_fonte}")
 
-        # 2) Cópia em Parquet/Snappy no data lake (caminho único por execução: histórico preservado)
+        # 2) Cópia em Parquet/Snappy no data lake (caminho único por execução: histórico preservado).
+        #    Lê a FONTE com as mesmas colunas de controle, e não a Bronze: filtrar a Bronze por
+        #    _run_id não evita ler a partição do dia inteira, e o custo crescia a cada execução.
         export = client.query(
             f"EXPORT DATA OPTIONS (uri='gs://{config.BUCKET}/{prefixo}part-*.parquet', "
             f"format='PARQUET', compression='SNAPPY') AS "
-            f"SELECT * FROM `{destino}` WHERE DATE(_ingested_at) = DATE '{data}' AND _run_id = '{run_id}'")
+            f"SELECT s.*, '{run_id}' AS _run_id, TIMESTAMP '{ingested_at.isoformat()}' AS _ingested_at, "
+            f"'{origem}' AS _source_table FROM `{origem}` s")
         export.result()
 
         reg["bytes_processados"] = (insert.total_bytes_processed or 0) + (export.total_bytes_processed or 0)
