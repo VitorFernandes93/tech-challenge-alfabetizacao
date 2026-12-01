@@ -1,0 +1,17 @@
+run_id=20261201T154750Z-17b517
+  bronze.meta_alfabetizacao_brasil: carga 20261123T235101Z-c50c32 (3 linhas)
+  bronze.dicionario: carga 20261123T235101Z-c50c32 (27 linhas)
+  bronze.meta_alfabetizacao_uf: carga 20261123T235101Z-c50c32 (81 linhas)
+  bronze.uf: carga 20261123T235101Z-c50c32 (145 linhas)
+  bronze.meta_alfabetizacao_municipio: carga 20261123T235101Z-c50c32 (10704 linhas)
+  bronze.municipio: carga 20261123T235101Z-c50c32 (23995 linhas)
+  bronze.alunos: carga 20261123T235101Z-c50c32 (3867999 linhas)
+[SUCESSO] build_staging dim_uf | 2.684s | entrada=None saida=27 bytes=0
+[SUCESSO] build_staging dim_rede | 2.669s | entrada=27 saida=7 bytes=7720
+[SUCESSO] build_staging dim_rede_rotulo_meta | 2.349s | entrada=None saida=2 bytes=0
+[SUCESSO] build_staging resultado_municipio | 5.518s | entrada=23995 saida=23995 bytes=10496091
+[SUCESSO] build_staging resultado_uf | 2.874s | entrada=145 saida=145 bytes=60751
+[SUCESSO] build_staging meta_brasil | 2.368s | entrada=3 saida=21 bytes=1503
+[SUCESSO] build_staging meta_uf | 2.508s | entrada=81 saida=567 bytes=40323
+[SUCESSO] build_staging meta_municipio | 3.297s | entrada=10704 saida=74928 bytes=6018207
+[SUCESSO] build_staging alunos | 7.234s | entrada=3867999 saida=3867999 bytes=1529818309
