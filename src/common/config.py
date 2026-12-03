@@ -21,3 +21,6 @@ SOURCE_DATASET = _obrigatoria("SOURCE_DATASET")  # ex.: basedosdados.br_inep_ava
 ALERT_WEBHOOK_URL = os.environ.get("ALERT_WEBHOOK_URL", "").strip()
 
 DS_BRONZE, DS_SILVER, DS_GOLD, DS_OPS = "bronze", "silver", "gold", "ops"
+
+# Dataset intermediário da camada Gold.
+DS_GOLD_STG = "gold_stg"
